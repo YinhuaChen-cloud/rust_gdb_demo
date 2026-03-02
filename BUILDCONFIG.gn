@@ -1,0 +1,2 @@
+# Minimal build config for standalone GN project.
+set_default_toolchain("//toolchain:default")

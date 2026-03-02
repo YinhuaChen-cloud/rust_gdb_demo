@@ -1,0 +1,4 @@
+action("rust_gdb_demo") {
+  script = "//tools/build_rust.py"
+  outputs = [ "$root_build_dir/rust_gdb_demo" ]
+}
